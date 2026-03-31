@@ -20,6 +20,7 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
+    namespace 'my.insta.androrealm'
 
     configurations.all {
         resolutionStrategy.eachDependency { DependencyResolveDetails details ->
