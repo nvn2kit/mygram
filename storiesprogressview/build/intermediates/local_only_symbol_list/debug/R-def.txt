@@ -1,0 +1,7 @@
+R_DEF: Internal format may change without notice
+local
+attr? progressCount
+id front_progress
+id max_progress
+layout pausable_progress_bar
+styleable StoriesProgressView progressCount

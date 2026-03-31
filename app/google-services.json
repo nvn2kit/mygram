@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "880743476253",
+    "project_id": "mygram-b78c3",
+    "storage_bucket": "mygram-b78c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:880743476253:android:b669f18d9e6ed687f12af4",
+        "android_client_info": {
+          "package_name": "my.insta.androrealm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyTQ_L5iG1_yz7RTz9c67qtrPomK0Ra64"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
